@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+.venv-tts/
+.venv-ace/
+__pycache__/
+*.py[cod]
+.env
+*.sqlite3*
+.local/
+.cache/
+.pytest_cache/
+*.log
+data/

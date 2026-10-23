@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0",
+  "project_id": "rabbit-moon-forest",
+  "source_language": "ko-KR",
+  "target_languages": [
+    "en-US",
+    "es-ES"
+  ],
+  "characters": [
+    {
+      "character_id": "narrator",
+      "name": "내레이터",
+      "role": "narrator"
+    },
+    {
+      "character_id": "rabbit",
+      "name": "토끼",
+      "role": "character"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene-001",
+      "order": 1,
+      "image_path": "images/scene-001.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-002",
+      "order": 2,
+      "image_path": "images/scene-002.png",
+      "motion": "pan_right",
+      "transition_ms": 500,
+      "music": null
+    }
+  ],
+  "music": {
+    "music_prompt": "Gentle piano and music box, warm peaceful forest fairy tale, instrumental, no vocals",
+    "mood_tags": [
+      "warm",
+      "peaceful"
+    ],
+    "instrumental": true,
+    "seed": 1042
+  },
+  "localized_content": [
+    {
+      "language_code": "ko-KR",
+      "title": "토끼와 달빛 숲",
+      "description": "토끼가 달빛 숲에서 친구를 찾는 이야기.",
+      "voice_bindings": [
+        {
+          "speaker_id": "narrator",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "rabbit",
+          "voice_profile_id": null
+        }
+      ],
+      "scenes": [
+        {
+          "scene_id": "scene-001",
+          "dialogues": [
+            {
+              "dialogue_id": "line-001",
+              "speaker_id": "narrator",
+              "dialogue": "달빛이 작은 숲을 부드럽게 비추었습니다.",
+              "subtitle": "달빛이 작은 숲을 부드럽게 비추었습니다.",
+              "spoken_text": null,
+              "emotion": "gentle",
+              "speed": 1,
+              "pause_after_ms": 400
+            },
+            {
+              "dialogue_id": "line-002",
+              "speaker_id": "rabbit",
+              "dialogue": "친구는 어디에 있을까?",
+              "subtitle": "친구는 어디에 있을까?",
+              "spoken_text": null,
+              "emotion": "curious",
+              "speed": 1,
+              "pause_after_ms": 400
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-002",
+          "dialogues": [
+            {
+              "dialogue_id": "line-003",
+              "speaker_id": "narrator",
+              "dialogue": "나무 뒤에서 작은 목소리가 들려왔습니다.",
+              "subtitle": "나무 뒤에서 작은 목소리가 들려왔습니다.",
+              "spoken_text": null,
+              "emotion": "gentle",
+              "speed": 1,
+              "pause_after_ms": 400
+            },
+            {
+              "dialogue_id": "line-004",
+              "speaker_id": "rabbit",
+              "dialogue": "여기 있었구나! 함께 집에 가자.",
+              "subtitle": "여기 있었구나! 함께 집에 가자.",
+              "spoken_text": null,
+              "emotion": "curious",
+              "speed": 1,
+              "pause_after_ms": 400
+            }
+          ]
+        }
+      ],
+      "music_override": null
+    },
+    {
+      "language_code": "en-US",
+      "title": "The Rabbit and the Moonlit Forest",
+      "description": "A little rabbit searches for a friend in a moonlit forest.",
+      "voice_bindings": [
+        {
+          "speaker_id": "narrator",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "rabbit",
+          "voice_profile_id": null
+        }
+      ],
+      "scenes": [
+        {
+          "scene_id": "scene-001",
+          "dialogues": [
+            {
+              "dialogue_id": "line-001",
+              "speaker_id": "narrator",
+              "dialogue": "Moonlight softly lit the little forest.",
+              "subtitle": "Moonlight softly lit the little forest.",
+              "spoken_text": null,
+              "emotion": "gentle",
+              "speed": 1,
+              "pause_after_ms": 400
+            },
+            {
+              "dialogue_id": "line-002",
+              "speaker_id": "rabbit",
+              "dialogue": "Where could my friend be?",
+              "subtitle": "Where could my friend be?",
+              "spoken_text": null,
+              "emotion": "curious",
+              "speed": 1,
+              "pause_after_ms": 400
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-002",
+          "dialogues": [
+            {
+              "dialogue_id": "line-003",
+              "speaker_id": "narrator",
+              "dialogue": "A small voice came from behind a tree.",
+              "subtitle": "A small voice came from behind a tree.",
+              "spoken_text": null,
+              "emotion": "gentle",
+              "speed": 1,
+              "pause_after_ms": 400
+            },
+            {
+              "dialogue_id": "line-004",
+              "speaker_id": "rabbit",
+              "dialogue": "There you are! Let's go home together.",
+              "subtitle": "There you are! Let's go home together.",
+              "spoken_text": null,
+              "emotion": "curious",
+              "speed": 1,
+              "pause_after_ms": 400
+            }
+          ]
+        }
+      ],
+      "music_override": null
+    },
+    {
+      "language_code": "es-ES",
+      "title": "El conejo y el bosque iluminado por la luna",
+      "description": "Un pequeño conejo busca a su amigo en un bosque iluminado por la luna.",
+      "voice_bindings": [
+        {
+          "speaker_id": "narrator",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "rabbit",
+          "voice_profile_id": null
+        }
+      ],
+      "scenes": [
+        {
+          "scene_id": "scene-001",
+          "dialogues": [
+            {
+              "dialogue_id": "line-001",
+              "speaker_id": "narrator",
+              "dialogue": "La luz de la luna iluminaba suavemente el pequeño bosque.",
+              "subtitle": "La luz de la luna iluminaba suavemente el pequeño bosque.",
+              "spoken_text": null,
+              "emotion": "gentle",
+              "speed": 1,
+              "pause_after_ms": 400
+            },
+            {
+              "dialogue_id": "line-002",
+              "speaker_id": "rabbit",
+              "dialogue": "¿Dónde estará mi amigo?",
+              "subtitle": "¿Dónde estará mi amigo?",
+              "spoken_text": null,
+              "emotion": "curious",
+              "speed": 1,
+              "pause_after_ms": 400
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-002",
+          "dialogues": [
+            {
+              "dialogue_id": "line-003",
+              "speaker_id": "narrator",
+              "dialogue": "Una vocecita se oyó detrás de un árbol.",
+              "subtitle": "Una vocecita se oyó detrás de un árbol.",
+              "spoken_text": null,
+              "emotion": "gentle",
+              "speed": 1,
+              "pause_after_ms": 400
+            },
+            {
+              "dialogue_id": "line-004",
+              "speaker_id": "rabbit",
+              "dialogue": "¡Aquí estás! Volvamos juntos a casa.",
+              "subtitle": "¡Aquí estás! Volvamos juntos a casa.",
+              "spoken_text": null,
+              "emotion": "curious",
+              "speed": 1,
+              "pause_after_ms": 400
+            }
+          ]
+        }
+      ],
+      "music_override": null
+    }
+  ],
+  "output_settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "container": "mp4",
+    "subtitles": "burn_in"
+  }
+}

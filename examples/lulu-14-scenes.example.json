@@ -1,0 +1,780 @@
+{
+  "schema_version": "2.0",
+  "project_id": "story-lulu-example-20261015",
+  "source_language": "ko-KR",
+  "target_languages": [],
+  "characters": [
+    {
+      "character_id": "narrator",
+      "name": "내레이터",
+      "role": "narrator"
+    },
+    {
+      "character_id": "lulu",
+      "name": "루루",
+      "role": "character"
+    },
+    {
+      "character_id": "mom",
+      "name": "엄마 토끼",
+      "role": "character"
+    },
+    {
+      "character_id": "sparkle",
+      "name": "반짝이",
+      "role": "character"
+    },
+    {
+      "character_id": "front_tooth",
+      "name": "앞니",
+      "role": "character"
+    },
+    {
+      "character_id": "molar",
+      "name": "어금니",
+      "role": "character"
+    },
+    {
+      "character_id": "teeth",
+      "name": "이빨 친구들",
+      "role": "character"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene-1",
+      "order": 1,
+      "image_path": "images/scene-1.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-2",
+      "order": 2,
+      "image_path": "images/scene-2.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-3",
+      "order": 3,
+      "image_path": "images/scene-3.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-4",
+      "order": 4,
+      "image_path": "images/scene-4.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-5",
+      "order": 5,
+      "image_path": "images/scene-5.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-6",
+      "order": 6,
+      "image_path": "images/scene-6.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-7",
+      "order": 7,
+      "image_path": "images/scene-7.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-8",
+      "order": 8,
+      "image_path": "images/scene-8.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-9",
+      "order": 9,
+      "image_path": "images/scene-9.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-10",
+      "order": 10,
+      "image_path": "images/scene-10.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-11",
+      "order": 11,
+      "image_path": "images/scene-11.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-12",
+      "order": 12,
+      "image_path": "images/scene-12.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-13",
+      "order": 13,
+      "image_path": "images/scene-13.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    },
+    {
+      "scene_id": "scene-14",
+      "order": 14,
+      "image_path": "images/scene-14.png",
+      "motion": "zoom_in",
+      "transition_ms": 500,
+      "music": null
+    }
+  ],
+  "music": {
+    "music_prompt": "따뜻하고 잔잔한 어린이 잠자리 동화 배경음악",
+    "mood_tags": [
+      "따뜻함",
+      "동화"
+    ],
+    "instrumental": true,
+    "seed": 1042
+  },
+  "localized_content": [
+    {
+      "language_code": "ko-KR",
+      "title": "토끼 루루와 반짝반짝 이빨 마을",
+      "description": "양치하기 싫어하는 우리 아이를 위한 따뜻한 창작동화입니다. 작은 토끼 루루와 함께 신비로운 이빨 마을로 여행을 떠나보세요. 아이들이 양치질의 중요성을 자연스럽게 이해하고 좋은 생활습관을 기를 수 있도록 구성했어요. 3~7세 아이들이 잠들기 전에 듣기 좋은 동화입니다.",
+      "voice_bindings": [
+        {
+          "speaker_id": "narrator",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "lulu",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "mom",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "sparkle",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "front_tooth",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "molar",
+          "voice_profile_id": null
+        },
+        {
+          "speaker_id": "teeth",
+          "voice_profile_id": null
+        }
+      ],
+      "scenes": [
+        {
+          "scene_id": "scene-1",
+          "dialogues": [
+            {
+              "dialogue_id": "line-1-narration",
+              "speaker_id": "narrator",
+              "dialogue": "옛날 옛날, 초록빛 나무들이 가득한 아름다운 숲속 마을에 작은 토끼 루루가 살고 있었어요. 루루는 달콤한 딸기 케이크와 폭신폭신한 솜사탕을 무척 좋아했답니다. 하지만 루루에게는 딱 하나, 정말 하기 싫은 일이 있었어요. 바로 양치질이었지요.",
+              "subtitle": "옛날 옛날, 초록빛 나무들이 가득한 아름다운 숲속 마을에 작은 토끼 루루가 살고 있었어요. 루루는 달콤한 딸기 케이크와 폭신폭신한 솜사탕을 무척 좋아했답니다. 하지만 루루에게는 딱 하나, 정말 하기 싫은 일이 있었어요. 바로 양치질이었지요.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-2",
+          "dialogues": [
+            {
+              "dialogue_id": "line-2-narration",
+              "speaker_id": "narrator",
+              "dialogue": "어느 날 저녁, 엄마 토끼가 칫솔을 들고 루루의 방으로 들어왔어요. 루루는 엄마가 들고 있는 칫솔을 보자마자 이불 속으로 쏙 숨어버렸답니다.",
+              "subtitle": "어느 날 저녁, 엄마 토끼가 칫솔을 들고 루루의 방으로 들어왔어요. 루루는 엄마가 들고 있는 칫솔을 보자마자 이불 속으로 쏙 숨어버렸답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-2-1",
+              "speaker_id": "mom",
+              "dialogue": "루루야, 이제 잘 시간이야. 우리 양치하러 가자.",
+              "subtitle": "루루야, 이제 잘 시간이야. 우리 양치하러 가자.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-2-2",
+              "speaker_id": "lulu",
+              "dialogue": "싫어요, 엄마! 오늘은 양치 안 할래요! 내 이빨은 하나도 안 아픈걸요!",
+              "subtitle": "싫어요, 엄마! 오늘은 양치 안 할래요! 내 이빨은 하나도 안 아픈걸요!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-2-3",
+              "speaker_id": "mom",
+              "dialogue": "아프지 않더라도 우리 이빨은 매일 깨끗하게 닦아줘야 한단다.",
+              "subtitle": "아프지 않더라도 우리 이빨은 매일 깨끗하게 닦아줘야 한단다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-3",
+          "dialogues": [
+            {
+              "dialogue_id": "line-3-narration",
+              "speaker_id": "narrator",
+              "dialogue": "그날 밤이었어요. 창밖에 동그란 달님이 환하게 빛나고 있을 때, 루루의 귓가에 아주 작은 목소리가 들려왔어요. 베개 옆에서 조그마한 황금빛이 반짝이더니, 빛나는 날개를 가진 예쁜 요정이 나타났답니다.",
+              "subtitle": "그날 밤이었어요. 창밖에 동그란 달님이 환하게 빛나고 있을 때, 루루의 귓가에 아주 작은 목소리가 들려왔어요. 베개 옆에서 조그마한 황금빛이 반짝이더니, 빛나는 날개를 가진 예쁜 요정이 나타났답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-3-1",
+              "speaker_id": "sparkle",
+              "dialogue": "루루야! 루루야! 일어나 봐!",
+              "subtitle": "루루야! 루루야! 일어나 봐!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-3-2",
+              "speaker_id": "lulu",
+              "dialogue": "어? 넌 누구니?",
+              "subtitle": "어? 넌 누구니?",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-3-3",
+              "speaker_id": "sparkle",
+              "dialogue": "나는 이빨 요정 반짝이야! 나랑 신비한 마을에 가볼래?",
+              "subtitle": "나는 이빨 요정 반짝이야! 나랑 신비한 마을에 가볼래?",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-3-4",
+              "speaker_id": "lulu",
+              "dialogue": "신비한 마을? 어디에 있는데?",
+              "subtitle": "신비한 마을? 어디에 있는데?",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-3-5",
+              "speaker_id": "sparkle",
+              "dialogue": "바로 네 입속에 있는 마을이지!",
+              "subtitle": "바로 네 입속에 있는 마을이지!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-4",
+          "dialogues": [
+            {
+              "dialogue_id": "line-4-narration",
+              "speaker_id": "narrator",
+              "dialogue": "반짝이가 마법 지팡이를 휘둘렀어요. 슈우웅! 루루의 몸이 솜털처럼 작아졌어요. 두 친구는 반짝이는 별빛 길을 따라 날아갔답니다. 잠시 후, 하얀 이빨 모양의 작은 집들이 가득한 신기한 마을이 눈앞에 펼쳐졌어요.",
+              "subtitle": "반짝이가 마법 지팡이를 휘둘렀어요. 슈우웅! 루루의 몸이 솜털처럼 작아졌어요. 두 친구는 반짝이는 별빛 길을 따라 날아갔답니다. 잠시 후, 하얀 이빨 모양의 작은 집들이 가득한 신기한 마을이 눈앞에 펼쳐졌어요.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-4-1",
+              "speaker_id": "lulu",
+              "dialogue": "우와! 정말 신기해! 여기는 어디야?",
+              "subtitle": "우와! 정말 신기해! 여기는 어디야?",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-4-2",
+              "speaker_id": "sparkle",
+              "dialogue": "환영해, 루루! 여기가 바로 이빨 마을이야!",
+              "subtitle": "환영해, 루루! 여기가 바로 이빨 마을이야!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-5",
+          "dialogues": [
+            {
+              "dialogue_id": "line-5-narration",
+              "speaker_id": "narrator",
+              "dialogue": "그런데 어딘가 이상했어요. 예쁜 이빨 집마다 끈적끈적한 사탕 조각이 붙어 있었어요. 길바닥에는 케이크 부스러기가 여기저기 흩어져 있었지요. 반짝여야 할 마을이 지저분하고 슬퍼 보였답니다.",
+              "subtitle": "그런데 어딘가 이상했어요. 예쁜 이빨 집마다 끈적끈적한 사탕 조각이 붙어 있었어요. 길바닥에는 케이크 부스러기가 여기저기 흩어져 있었지요. 반짝여야 할 마을이 지저분하고 슬퍼 보였답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-5-1",
+              "speaker_id": "lulu",
+              "dialogue": "어? 여기는 왜 이렇게 지저분해?",
+              "subtitle": "어? 여기는 왜 이렇게 지저분해?",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-5-2",
+              "speaker_id": "sparkle",
+              "dialogue": "루루야, 오늘 네가 먹은 음식들이 아직 이빨 사이에 남아 있기 때문이야.",
+              "subtitle": "루루야, 오늘 네가 먹은 음식들이 아직 이빨 사이에 남아 있기 때문이야.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-6",
+          "dialogues": [
+            {
+              "dialogue_id": "line-6-narration",
+              "speaker_id": "narrator",
+              "dialogue": "그때였어요. 작은 이빨 집 하나가 훌쩍훌쩍 울기 시작했어요. 옆에 있던 앞니 친구도 슬픈 표정으로 루루를 바라보았답니다.",
+              "subtitle": "그때였어요. 작은 이빨 집 하나가 훌쩍훌쩍 울기 시작했어요. 옆에 있던 앞니 친구도 슬픈 표정으로 루루를 바라보았답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-6-1",
+              "speaker_id": "molar",
+              "dialogue": "루루야, 나는 어금니야. 네가 먹은 케이크 부스러기가 아직 내 옆에 붙어 있어.",
+              "subtitle": "루루야, 나는 어금니야. 네가 먹은 케이크 부스러기가 아직 내 옆에 붙어 있어.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-6-2",
+              "speaker_id": "front_tooth",
+              "dialogue": "나도 다시 깨끗하고 반짝반짝해지고 싶어!",
+              "subtitle": "나도 다시 깨끗하고 반짝반짝해지고 싶어!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-6-3",
+              "speaker_id": "lulu",
+              "dialogue": "정말 미안해. 너희가 이렇게 불편한 줄 몰랐어.",
+              "subtitle": "정말 미안해. 너희가 이렇게 불편한 줄 몰랐어.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-6-4",
+              "speaker_id": "sparkle",
+              "dialogue": "괜찮아, 루루. 지금부터 깨끗하게 도와주면 돼!",
+              "subtitle": "괜찮아, 루루. 지금부터 깨끗하게 도와주면 돼!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-7",
+          "dialogues": [
+            {
+              "dialogue_id": "line-7-narration",
+              "speaker_id": "narrator",
+              "dialogue": "바로 그때, 마을 저편에서 신나는 노랫소리가 들려왔어요. 반짝이는 기찻길을 따라 파란색 칫솔 기차가 달려오고 있었답니다. 기차 위에는 부드러운 하얀 칫솔모가 가득했어요.",
+              "subtitle": "바로 그때, 마을 저편에서 신나는 노랫소리가 들려왔어요. 반짝이는 기찻길을 따라 파란색 칫솔 기차가 달려오고 있었답니다. 기차 위에는 부드러운 하얀 칫솔모가 가득했어요.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-7-1",
+              "speaker_id": "sparkle",
+              "dialogue": "루루야, 네가 칫솔 기차의 기관사가 되어볼래?",
+              "subtitle": "루루야, 네가 칫솔 기차의 기관사가 되어볼래?",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-7-2",
+              "speaker_id": "lulu",
+              "dialogue": "좋아! 내가 이빨 마을을 깨끗하게 만들어줄게!",
+              "subtitle": "좋아! 내가 이빨 마을을 깨끗하게 만들어줄게!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-8",
+          "dialogues": [
+            {
+              "dialogue_id": "line-8-narration",
+              "speaker_id": "narrator",
+              "dialogue": "루루는 먼저 앞니 마을을 깨끗하게 닦았어요. 다음에는 어금니 마을로 달려갔지요. 칫솔 기차는 이빨의 앞쪽과 뒤쪽, 씹는 면까지 부드럽게 쓱싹쓱싹 닦아주었답니다.",
+              "subtitle": "루루는 먼저 앞니 마을을 깨끗하게 닦았어요. 다음에는 어금니 마을로 달려갔지요. 칫솔 기차는 이빨의 앞쪽과 뒤쪽, 씹는 면까지 부드럽게 쓱싹쓱싹 닦아주었답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-8-1",
+              "speaker_id": "lulu",
+              "dialogue": "쓱싹쓱싹, 반짝반짝! 우리 이빨 깨끗하게! 오늘 밤도 반짝반짝!",
+              "subtitle": "쓱싹쓱싹, 반짝반짝! 우리 이빨 깨끗하게! 오늘 밤도 반짝반짝!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-8-2",
+              "speaker_id": "sparkle",
+              "dialogue": "정말 잘하고 있어, 루루! 이빨의 모든 면을 꼼꼼하게 닦아주는 거야!",
+              "subtitle": "정말 잘하고 있어, 루루! 이빨의 모든 면을 꼼꼼하게 닦아주는 거야!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-9",
+          "dialogues": [
+            {
+              "dialogue_id": "line-9-narration",
+              "speaker_id": "narrator",
+              "dialogue": "그런데 루루는 이빨 집들 사이에 아주 좁은 골목이 있다는 걸 발견했어요. 그곳은 칫솔 기차가 들어가기 어려운 곳이었지요.",
+              "subtitle": "그런데 루루는 이빨 집들 사이에 아주 좁은 골목이 있다는 걸 발견했어요. 그곳은 칫솔 기차가 들어가기 어려운 곳이었지요.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-9-1",
+              "speaker_id": "lulu",
+              "dialogue": "반짝아, 이 좁은 곳은 어떻게 청소해야 해?",
+              "subtitle": "반짝아, 이 좁은 곳은 어떻게 청소해야 해?",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-9-2",
+              "speaker_id": "sparkle",
+              "dialogue": "그럴 때는 치실 친구의 도움을 받으면 된단다!",
+              "subtitle": "그럴 때는 치실 친구의 도움을 받으면 된단다!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-10",
+          "dialogues": [
+            {
+              "dialogue_id": "line-10-narration",
+              "speaker_id": "narrator",
+              "dialogue": "드디어 모든 이빨 집이 깨끗해졌어요. 하얀 이빨 친구들은 기뻐서 춤을 추기 시작했답니다. 온 마을이 밤하늘의 별처럼 반짝반짝 빛났어요.",
+              "subtitle": "드디어 모든 이빨 집이 깨끗해졌어요. 하얀 이빨 친구들은 기뻐서 춤을 추기 시작했답니다. 온 마을이 밤하늘의 별처럼 반짝반짝 빛났어요.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-10-1",
+              "speaker_id": "teeth",
+              "dialogue": "고마워, 루루! 우리 마을을 깨끗하게 지켜줘서 고마워!",
+              "subtitle": "고마워, 루루! 우리 마을을 깨끗하게 지켜줘서 고마워!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-10-2",
+              "speaker_id": "lulu",
+              "dialogue": "야호! 이제 모두 깨끗해졌어!",
+              "subtitle": "야호! 이제 모두 깨끗해졌어!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-11",
+          "dialogues": [
+            {
+              "dialogue_id": "line-11-narration",
+              "speaker_id": "narrator",
+              "dialogue": "반짝이 요정은 루루에게 작고 빛나는 별 하나를 선물했어요. 그 별은 루루가 이빨 친구들을 잘 돌볼 수 있도록 도와주는 특별한 약속의 별이었답니다.",
+              "subtitle": "반짝이 요정은 루루에게 작고 빛나는 별 하나를 선물했어요. 그 별은 루루가 이빨 친구들을 잘 돌볼 수 있도록 도와주는 특별한 약속의 별이었답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-11-1",
+              "speaker_id": "sparkle",
+              "dialogue": "루루야, 이건 반짝반짝 약속의 별이야!",
+              "subtitle": "루루야, 이건 반짝반짝 약속의 별이야!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-11-2",
+              "speaker_id": "lulu",
+              "dialogue": "나 약속할게! 매일 아침이랑 자기 전에 꼭 양치할 거야!",
+              "subtitle": "나 약속할게! 매일 아침이랑 자기 전에 꼭 양치할 거야!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-11-3",
+              "speaker_id": "sparkle",
+              "dialogue": "정말 멋진 약속이구나, 루루!",
+              "subtitle": "정말 멋진 약속이구나, 루루!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-12",
+          "dialogues": [
+            {
+              "dialogue_id": "line-12-narration",
+              "speaker_id": "narrator",
+              "dialogue": "슈우웅! 눈 깜짝할 사이에 루루는 다시 포근한 침실로 돌아왔어요. 루루는 침대에서 벌떡 일어나 엄마를 불렀답니다.",
+              "subtitle": "슈우웅! 눈 깜짝할 사이에 루루는 다시 포근한 침실로 돌아왔어요. 루루는 침대에서 벌떡 일어나 엄마를 불렀답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-12-1",
+              "speaker_id": "lulu",
+              "dialogue": "엄마! 나 양치할래요!",
+              "subtitle": "엄마! 나 양치할래요!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-12-2",
+              "speaker_id": "mom",
+              "dialogue": "그럼, 우리 루루! 엄마랑 같이 양치하자.",
+              "subtitle": "그럼, 우리 루루! 엄마랑 같이 양치하자.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-12-3",
+              "speaker_id": "lulu",
+              "dialogue": "내 이빨 마을을 깨끗하고 행복하게 지켜줄 거예요!",
+              "subtitle": "내 이빨 마을을 깨끗하고 행복하게 지켜줄 거예요!",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-13",
+          "dialogues": [
+            {
+              "dialogue_id": "line-13-narration",
+              "speaker_id": "narrator",
+              "dialogue": "엄마의 도움을 받아 구석구석 꼼꼼하게 양치한 루루는 다시 따뜻한 이불 속으로 들어갔어요. 창밖의 달님이 빙그레 웃고 있었고, 밤하늘에는 작은 별들이 반짝이고 있었답니다.",
+              "subtitle": "엄마의 도움을 받아 구석구석 꼼꼼하게 양치한 루루는 다시 따뜻한 이불 속으로 들어갔어요. 창밖의 달님이 빙그레 웃고 있었고, 밤하늘에는 작은 별들이 반짝이고 있었답니다.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            },
+            {
+              "dialogue_id": "line-13-1",
+              "speaker_id": "lulu",
+              "dialogue": "잘 자, 앞니야. 잘 자, 어금니야. 잘 자, 반짝이 요정아.",
+              "subtitle": "잘 자, 앞니야. 잘 자, 어금니야. 잘 자, 반짝이 요정아.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        },
+        {
+          "scene_id": "scene-14",
+          "dialogues": [
+            {
+              "dialogue_id": "line-14-narration",
+              "speaker_id": "narrator",
+              "dialogue": "그날 이후 루루는 매일 이빨 친구들을 깨끗하게 돌보았어요. 꿈속 어딘가에서는 신비한 이빨 마을이 오늘도 반짝반짝 빛나고 있었답니다. 잘 자요, 우리 아가. 오늘도 참 잘했어요. 끝.",
+              "subtitle": "그날 이후 루루는 매일 이빨 친구들을 깨끗하게 돌보았어요. 꿈속 어딘가에서는 신비한 이빨 마을이 오늘도 반짝반짝 빛나고 있었답니다. 잘 자요, 우리 아가. 오늘도 참 잘했어요. 끝.",
+              "spoken_text": null,
+              "emotion": "neutral",
+              "speed": 1.0,
+              "pause_after_ms": 300,
+              "subtitle_offset_ms": 0
+            }
+          ]
+        }
+      ],
+      "music_override": null
+    }
+  ],
+  "output_settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "container": "mp4",
+    "subtitles": "burn_in"
+  }
+}
